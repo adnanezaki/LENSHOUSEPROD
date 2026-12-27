@@ -1,0 +1,827 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#0A0A0A">
+  <title>Lens House Prod — Production Audiovisuelle, SMMA &amp; Studio Podcast à Mohammedia</title>
+  <meta
+    name="description"
+    content="Lens House Prod : agence de production audiovisuelle, SMMA et studio podcast à Mohammedia, Maroc. Intervention sur l'axe Mohammedia – Casablanca – Rabat."
+  >
+  <!-- Open Graph (partage Instagram / WhatsApp / LinkedIn) -->
+  <meta property="og:title" content="Lens House Prod — Donnez une image cinématographique à votre marque">
+  <meta property="og:description" content="Production audiovisuelle, SMMA &amp; Studio Podcast à Mohammedia (axe Casablanca – Rabat).">
+  <meta property="og:type" content="website">
+  <meta property="og:image" content="assets/hero-studio.jpg">
+
+  <!-- Typographies : Syne (titres), Space Grotesk (labels / specs), Inter (corps de texte) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Space+Grotesk:wght@400;500;600;700&family=Syne:wght@600;700;800&display=swap"
+    rel="stylesheet"
+  >
+
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <!-- Lien d'évitement accessibilité -->
+  <a class="skip-link" href="#contenu-principal">Aller au contenu principal</a>
+
+  <!-- Texture grain cinématographique très subtile -->
+  <div class="film-grain" aria-hidden="true"></div>
+
+  <!-- =====================================================================
+       NAVBAR FIXE (translucide au scroll + menu burger mobile)
+       ===================================================================== -->
+  <header class="site-header" id="site-header">
+    <div class="container header-inner">
+      <!-- Logo texte -->
+      <a href="#accueil" class="brand" aria-label="Lens House Prod — Accueil">
+        <span class="brand-mark" aria-hidden="true"></span>
+        <span class="brand-text">
+          LENS HOUSE <span class="brand-accent">PROD</span>
+        </span>
+      </a>
+
+      <!-- Navigation Desktop -->
+      <nav class="nav-desktop" aria-label="Navigation principale">
+        <a href="#services" class="nav-link">Services</a>
+        <a href="#studio" class="nav-link">Le Studio</a>
+        <a href="#portfolio" class="nav-link">Portfolio</a>
+        <a href="#packs" class="nav-link">Packs</a>
+        <a href="#contact" class="nav-link">Contact</a>
+      </nav>
+
+      <!-- Bouton CTA Desktop + Burger Mobile -->
+      <div class="header-actions">
+        <a href="#contact" class="btn btn-primary btn-sm nav-cta" data-service-select="Studio Podcast (Location)">
+          <span>Réserver / Devis</span>
+          <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <line x1="7" y1="17" x2="17" y2="7"></line>
+            <polyline points="7 7 17 7 17 17"></polyline>
+          </svg>
+        </a>
+
+        <button
+          type="button"
+          class="burger"
+          id="burger-btn"
+          aria-label="Ouvrir le menu de navigation"
+          aria-expanded="false"
+          aria-controls="mobile-menu"
+        >
+          <span class="burger-line"></span>
+          <span class="burger-line"></span>
+          <span class="burger-line"></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Menu Mobile plein écran -->
+  <div class="mobile-menu" id="mobile-menu" aria-hidden="true">
+    <div class="mobile-menu-inner">
+      <nav class="mobile-nav" aria-label="Navigation mobile">
+        <a href="#services" class="mobile-nav-link"><span>01</span>Services</a>
+        <a href="#studio" class="mobile-nav-link"><span>02</span>Le Studio</a>
+        <a href="#portfolio" class="mobile-nav-link"><span>03</span>Portfolio</a>
+        <a href="#packs" class="mobile-nav-link"><span>04</span>Packs</a>
+        <a href="#contact" class="mobile-nav-link"><span>05</span>Contact</a>
+      </nav>
+
+      <div class="mobile-menu-footer">
+        <a href="#contact" class="btn btn-primary btn-block mobile-cta" data-service-select="Studio Podcast (Location)">
+          Réserver / Demander un devis
+        </a>
+        <div class="mobile-menu-meta">
+          <span>Mohammedia · Casablanca · Rabat</span>
+          <a href="https://wa.me/212600000000" target="_blank" rel="noopener noreferrer" data-whatsapp-link>
+            WhatsApp Direct ↗
+          </a>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- =====================================================================
+       CONTENU PRINCIPAL
+       ===================================================================== -->
+  <main id="contenu-principal">
+
+    <!-- -------------------------------------------------------------------
+         HERO SECTION (plein écran)
+         Pour activer votre vidéo showreel en boucle :
+         1. Déposez votre fichier MP4 optimisé dans assets/showreel.mp4
+         2. Décommentez la balise <video> ci-dessous
+         ------------------------------------------------------------------- -->
+    <section class="hero" id="accueil" aria-label="Présentation Lens House Prod">
+      <div class="hero-media" aria-hidden="true">
+        <!--
+        <video class="hero-video" autoplay muted loop playsinline poster="assets/hero-studio.jpg">
+          <source src="assets/showreel.mp4" type="video/mp4">
+        </video>
+        -->
+        <img
+          src="assets/hero-studio.jpg"
+          alt=""
+          class="hero-bg-img"
+          loading="eager"
+          decoding="async"
+        >
+        <div class="hero-overlay"></div>
+        <div class="hero-spotlight"></div>
+      </div>
+
+      <div class="container hero-content">
+        <div class="hero-copy">
+          <p class="eyebrow hero-animate">
+            <span class="rec-dot" aria-hidden="true"></span>
+            Mohammedia · Casablanca · Rabat
+          </p>
+
+          <h1 class="hero-title hero-animate">
+            Donnez une image <span class="text-accent">cinématographique</span> à votre marque
+          </h1>
+
+          <p class="hero-subtitle hero-animate">
+            Production audiovisuelle, SMMA &amp; Studio Podcast à Mohammedia
+          </p>
+
+          <div class="hero-actions hero-animate">
+            <a href="#contact" class="btn btn-primary btn-lg" data-service-select="Studio Podcast (Location)">
+              <span>Réserver le Studio</span>
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <line x1="5" y1="12" x2="19" y2="12"></line>
+                <polyline points="12 5 19 12 12 19"></polyline>
+              </svg>
+            </a>
+            <a href="#portfolio" class="btn btn-outline btn-lg">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                <polygon points="6 4 20 12 6 20 6 4"></polygon>
+              </svg>
+              <span>Voir nos réalisations</span>
+            </a>
+          </div>
+        </div>
+
+        <div class="hero-bottom hero-animate">
+          <div class="hero-specs" aria-label="Atouts clés">
+            <div class="hero-spec">
+              <span class="hero-spec-value">4K</span>
+              <span class="hero-spec-label">Multi-caméras cinéma</span>
+            </div>
+            <div class="hero-spec-divider" aria-hidden="true"></div>
+            <div class="hero-spec">
+              <span class="hero-spec-value">360°</span>
+              <span class="hero-spec-label">Production &amp; SMMA</span>
+            </div>
+            <div class="hero-spec-divider" aria-hidden="true"></div>
+            <div class="hero-spec">
+              <span class="hero-spec-value">24h/48h</span>
+              <span class="hero-spec-label">Réponse &amp; Devis rapide</span>
+            </div>
+          </div>
+
+          <a href="#services" class="scroll-hint" aria-label="Défiler vers les services">
+            <span class="scroll-hint-text">Défiler</span>
+            <span class="scroll-hint-line" aria-hidden="true"></span>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Bandeau éditorial défilant -->
+    <div class="marquee" aria-hidden="true">
+      <div class="marquee-track">
+        <span>Studio Podcast</span><span class="marquee-dot">✦</span>
+        <span>Filmmaking &amp; Pub</span><span class="marquee-dot">✦</span>
+        <span>Reels &amp; TikTok</span><span class="marquee-dot">✦</span>
+        <span>Étalonnage &amp; Sound Design</span><span class="marquee-dot">✦</span>
+        <span>SMMA &amp; Ads</span><span class="marquee-dot">✦</span>
+        <span>Mohammedia · Casablanca · Rabat</span><span class="marquee-dot">✦</span>
+        <!-- Duplication pour boucle continue fluide -->
+        <span>Studio Podcast</span><span class="marquee-dot">✦</span>
+        <span>Filmmaking &amp; Pub</span><span class="marquee-dot">✦</span>
+        <span>Reels &amp; TikTok</span><span class="marquee-dot">✦</span>
+        <span>Étalonnage &amp; Sound Design</span><span class="marquee-dot">✦</span>
+        <span>SMMA &amp; Ads</span><span class="marquee-dot">✦</span>
+        <span>Mohammedia · Casablanca · Rabat</span><span class="marquee-dot">✦</span>
+      </div>
+    </div>
+
+    <!-- -------------------------------------------------------------------
+         SECTION 1 : NOS 3 PÔLES DE SERVICES
+         ------------------------------------------------------------------- -->
+    <section class="section" id="services">
+      <div class="container">
+        <div class="section-header reveal">
+          <div>
+            <p class="eyebrow">01 / Services</p>
+            <h2 class="section-title">Nos 3 pôles d'expertise</h2>
+          </div>
+          <p class="section-desc">
+            Une équipe créative et un équipement haut de gamme pour transformer votre vision en contenus mémorables et rentables.
+          </p>
+        </div>
+
+        <div class="services-grid">
+          <!-- Service 1 : Studio Podcast -->
+          <article class="service-card reveal">
+            <div class="service-card-top">
+              <span class="service-index">01</span>
+              <div class="service-icon" aria-hidden="true">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M12 2a3 3 0 0 0-3 3v7a3 3 0 0 0 6 0V5a3 3 0 0 0-3-3Z"></path>
+                  <path d="M19 10v2a7 7 0 0 1-14 0v-2"></path>
+                  <line x1="12" y1="19" x2="12" y2="22"></line>
+                  <line x1="8" y1="22" x2="16" y2="22"></line>
+                </svg>
+              </div>
+            </div>
+            <h3 class="service-title">Studio Podcast (Location)</h3>
+            <p class="service-text">
+              Plateau insonorisé et aménagé, caméras multi-angles, micros pro, éclairage cinéma, option montage et découpe en Reels/Shorts.
+            </p>
+            <ul class="service-tags">
+              <li>Plateau insonorisé</li>
+              <li>Multi-angles 4K</li>
+              <li>Option Reels / Shorts</li>
+            </ul>
+            <a href="#studio" class="service-link">
+              <span>Découvrir le studio</span>
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <line x1="5" y1="12" x2="19" y2="12"></line>
+                <polyline points="12 5 19 12 12 19"></polyline>
+              </svg>
+            </a>
+          </article>
+
+          <!-- Service 2 : Filmmaking & Video Editing -->
+          <article class="service-card reveal reveal-delay-1">
+            <div class="service-card-top">
+              <span class="service-index">02</span>
+              <div class="service-icon" aria-hidden="true">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="m22 8-6 4 6 4V8Z"></path>
+                  <rect width="14" height="12" x="2" y="6" rx="2" ry="2"></rect>
+                </svg>
+              </div>
+            </div>
+            <h3 class="service-title">Filmmaking &amp; Video Editing</h3>
+            <p class="service-text">
+              Films publicitaires, vidéos corporate, Reels/TikToks dynamiques, couverture d'événements, montage rythmé, étalonnage et sound design.
+            </p>
+            <ul class="service-tags">
+              <li>Films publicitaires</li>
+              <li>Corporate &amp; Events</li>
+              <li>Étalonnage &amp; Sound Design</li>
+            </ul>
+            <a href="#contact" class="service-link" data-service-select="Filmmaking &amp; Video Editing">
+              <span>Lancer un tournage</span>
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <line x1="5" y1="12" x2="19" y2="12"></line>
+                <polyline points="12 5 19 12 12 19"></polyline>
+              </svg>
+            </a>
+          </article>
+
+          <!-- Service 3 : SMMA & Publicité -->
+          <article class="service-card reveal reveal-delay-2">
+            <div class="service-card-top">
+              <span class="service-index">03</span>
+              <div class="service-icon" aria-hidden="true">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
+                  <polyline points="22 7 13.5 15.5 8.5 10.5 2 17"></polyline>
+                  <polyline points="16 7 22 7 22 13"></polyline>
+                </svg>
+              </div>
+            </div>
+            <h3 class="service-title">SMMA &amp; Publicité</h3>
+            <p class="service-text">
+              Stratégie éditoriale, gestion complète des réseaux sociaux (Instagram, TikTok, LinkedIn, YouTube), tournages mensuels et campagnes Meta/TikTok Ads.
+            </p>
+            <ul class="service-tags">
+              <li>Stratégie &amp; Gestion</li>
+              <li>IG / TikTok / LinkedIn / YT</li>
+              <li>Meta &amp; TikTok Ads</li>
+            </ul>
+            <a href="#contact" class="service-link" data-service-select="SMMA &amp; Publicité">
+              <span>Booster mes réseaux</span>
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <line x1="5" y1="12" x2="19" y2="12"></line>
+                <polyline points="12 5 19 12 12 19"></polyline>
+              </svg>
+            </a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- -------------------------------------------------------------------
+         SECTION 2 : LE STUDIO PODCAST (Mohammedia)
+         ------------------------------------------------------------------- -->
+    <section class="section section-alt" id="studio">
+      <div class="container">
+        <div class="studio-layout">
+          <!-- Visuel du plateau (remplacez assets/studio-podcast.jpg par vos vraies photos) -->
+          <div class="studio-visual reveal">
+            <div class="studio-frame">
+              <img
+                src="assets/studio-podcast.jpg"
+                alt="Plateau du studio podcast Lens House Prod à Mohammedia"
+                loading="lazy"
+                decoding="async"
+              >
+              <div class="studio-badge-top">
+                <span class="rec-dot" aria-hidden="true"></span>
+                <span>REC · 4K UHD</span>
+              </div>
+              <div class="studio-badge-bottom">
+                <span>Mohammedia, Maroc</span>
+                <span>À 25 min de Casablanca</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Présentation & équipements -->
+          <div class="studio-info reveal reveal-delay-1">
+            <p class="eyebrow">02 / Le Studio</p>
+            <h2 class="section-title">Un plateau pensé pour vos podcasts &amp; interviews</h2>
+            <p class="studio-lead">
+              Situé à Mohammedia et facilement accessible depuis Casablanca et Rabat, notre studio acoustique clé en main vous accueille dans une ambiance cinéma chaleureuse, prêt à enregistrer dès votre arrivée.
+            </p>
+
+            <h3 class="studio-subtitle">Équipements inclus</h3>
+            <ul class="equipment-list">
+              <li class="equipment-item">
+                <span class="equipment-icon" aria-hidden="true">
+                  <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M12 2a3 3 0 0 0-3 3v7a3 3 0 0 0 6 0V5a3 3 0 0 0-3-3Z"></path>
+                    <path d="M19 10v2a7 7 0 0 1-14 0v-2"></path>
+                  </svg>
+                </span>
+                <span>Micros studio</span>
+              </li>
+              <li class="equipment-item">
+                <span class="equipment-icon" aria-hidden="true">
+                  <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M14.5 4h-5L7 7H4a2 2 0 0 0-2 2v9a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2V9a2 2 0 0 0-2-2h-3l-2.5-3z"></path>
+                    <circle cx="12" cy="13" r="3"></circle>
+                  </svg>
+                </span>
+                <span>Caméras 4K</span>
+              </li>
+              <li class="equipment-item">
+                <span class="equipment-icon" aria-hidden="true">
+                  <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round">
+                    <circle cx="12" cy="12" r="4"></circle>
+                    <path d="M12 2v2"></path><path d="M12 20v2"></path>
+                    <path d="m4.93 4.93 1.41 1.41"></path><path d="m17.66 17.66 1.41 1.41"></path>
+                    <path d="M2 12h2"></path><path d="M20 12h2"></path>
+                    <path d="m6.34 17.66-1.41 1.41"></path><path d="m19.07 4.93-1.41 1.41"></path>
+                  </svg>
+                </span>
+                <span>Éclairage LED</span>
+              </li>
+              <li class="equipment-item">
+                <span class="equipment-icon" aria-hidden="true">
+                  <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round">
+                    <rect width="18" height="18" x="3" y="3" rx="2"></rect>
+                    <path d="M3 9h18"></path>
+                    <path d="M9 21V9"></path>
+                  </svg>
+                </span>
+                <span>Fond modulable</span>
+              </li>
+              <li class="equipment-item">
+                <span class="equipment-icon" aria-hidden="true">
+                  <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round">
+                    <rect width="20" height="14" x="2" y="3" rx="2"></rect>
+                    <line x1="8" y1="21" x2="16" y2="21"></line>
+                    <line x1="12" y1="17" x2="12" y2="21"></line>
+                  </svg>
+                </span>
+                <span>Monitoring &amp; Régie</span>
+              </li>
+            </ul>
+
+            <div class="studio-actions">
+              <a href="#contact" class="btn btn-primary btn-lg" data-service-select="Studio Podcast (Location)">
+                <span>Réserver un créneau</span>
+                <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <line x1="5" y1="12" x2="19" y2="12"></line>
+                  <polyline points="12 5 19 12 12 19"></polyline>
+                </svg>
+              </a>
+              <a
+                href="https://wa.me/212600000000?text=Bonjour%20Lens%20House%20Prod%2C%20je%20souhaite%20r%C3%A9server%20le%20studio%20podcast."
+                target="_blank"
+                rel="noopener noreferrer"
+                class="btn btn-outline btn-lg"
+                data-whatsapp-link
+                data-whatsapp-message="Bonjour Lens House Prod, je souhaite réserver le studio podcast à Mohammedia."
+              >
+                <span>Via WhatsApp</span>
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- -------------------------------------------------------------------
+         SECTION 3 : PORTFOLIO / RÉALISATIONS
+         Les projets sont gérés dynamiquement dans script.js (tableau PROJECTS)
+         pour ajouter facilement vos vidéos YouTube/Vimeo/MP4 ou photos.
+         ------------------------------------------------------------------- -->
+    <section class="section" id="portfolio">
+      <div class="container">
+        <div class="section-header section-header-portfolio reveal">
+          <div>
+            <p class="eyebrow">03 / Portfolio</p>
+            <h2 class="section-title">Nos réalisations</h2>
+          </div>
+
+          <!-- Filtres interactifs -->
+          <div class="filter-bar" role="group" aria-label="Filtrer les réalisations par catégorie">
+            <button type="button" class="filter-btn is-active" data-filter="all" aria-pressed="true">
+              Tous
+            </button>
+            <button type="button" class="filter-btn" data-filter="podcasts" aria-pressed="false">
+              Podcasts
+            </button>
+            <button type="button" class="filter-btn" data-filter="filmmaking" aria-pressed="false">
+              Filmmaking &amp; Pub
+            </button>
+            <button type="button" class="filter-btn" data-filter="reels" aria-pressed="false">
+              Reels &amp; SMMA
+            </button>
+          </div>
+        </div>
+
+        <!-- Grille injectée / synchronisée par script.js (avec fallback statique SEO) -->
+        <div class="portfolio-grid" id="portfolio-grid" aria-live="polite"></div>
+      </div>
+    </section>
+
+    <!-- -------------------------------------------------------------------
+         SECTION 4 : NOS PACKS & OFFRES
+         Modifiez facilement les prix ci-dessous (recherchez "EDIT: Prix")
+         ------------------------------------------------------------------- -->
+    <section class="section section-alt" id="packs">
+      <div class="container">
+        <div class="section-header section-header-center reveal">
+          <p class="eyebrow">04 / Offres</p>
+          <h2 class="section-title">Nos packs &amp; tarifs</h2>
+          <p class="section-desc">
+            Des formules claires et modulables selon la durée de tournage, le volume de montage et vos objectifs de croissance.
+          </p>
+        </div>
+
+        <div class="pricing-grid">
+          <!-- Pack 1 -->
+          <article class="price-card reveal">
+            <div class="price-card-header">
+              <span class="price-label">Location</span>
+              <h3 class="price-title">Pack Podcast</h3>
+              <p class="price-sub">À l'heure / Demi-journée</p>
+            </div>
+            <!-- EDIT: Prix du Pack Podcast (remplacez "[Prix]") -->
+            <div class="price-amount">
+              <span class="price-prefix">À partir de</span>
+              <span class="price-value">[Prix] DH</span>
+            </div>
+            <p class="price-summary">
+              Location studio + matériel + captation.
+            </p>
+            <ul class="price-features">
+              <li>Accès plateau insonorisé à Mohammedia</li>
+              <li>Caméras 4K multi-angles &amp; micros studio</li>
+              <li>Éclairage cinéma &amp; fond modulable</li>
+              <li>Supervision technique &amp; régie</li>
+              <li>Livraison des rushs bruts haute qualité</li>
+            </ul>
+            <a href="#contact" class="btn btn-outline btn-block" data-service-select="Studio Podcast (Location)">
+              Réserver ce pack
+            </a>
+          </article>
+
+          <!-- Pack 2 (Mis en avant) -->
+          <article class="price-card price-card-featured reveal reveal-delay-1">
+            <div class="featured-badge">Populaire</div>
+            <div class="price-card-header">
+              <span class="price-label">Complet</span>
+              <h3 class="price-title">Pack Podcast Clé en Main</h3>
+              <p class="price-sub">Production &amp; découpe réseaux</p>
+            </div>
+            <!-- EDIT: Prix du Pack Podcast Clé en Main (remplacez "[Prix]") -->
+            <div class="price-amount">
+              <span class="price-prefix">À partir de</span>
+              <span class="price-value">[Prix] DH</span>
+            </div>
+            <p class="price-summary">
+              Tournage + montage intégral + 5 Reels prêts à poster.
+            </p>
+            <ul class="price-features">
+              <li>Tout ce qui est inclus dans le Pack Location</li>
+              <li>Montage intégral multi-caméras</li>
+              <li>Étalonnage cinéma &amp; mixage audio pro</li>
+              <li>5 Reels / Shorts dynamiques sous-titrés</li>
+              <li>Exports optimisés YouTube, IG &amp; TikTok</li>
+            </ul>
+            <a href="#contact" class="btn btn-primary btn-block" data-service-select="Pack Podcast Clé en Main">
+              Réserver ce pack
+            </a>
+          </article>
+
+          <!-- Pack 3 -->
+          <article class="price-card reveal reveal-delay-2">
+            <div class="price-card-header">
+              <span class="price-label">Croissance</span>
+              <h3 class="price-title">Pack SMMA Mensuel</h3>
+              <p class="price-sub">Accompagnement 360°</p>
+            </div>
+            <!-- EDIT: Prix du Pack SMMA Mensuel (remplacez "Sur devis" ou indiquez "À partir de X DH") -->
+            <div class="price-amount">
+              <span class="price-prefix">Formule personnalisée</span>
+              <span class="price-value">Sur devis</span>
+            </div>
+            <p class="price-summary">
+              Stratégie + tournages + montage + gestion réseaux &amp; Ads.
+            </p>
+            <ul class="price-features">
+              <li>Stratégie éditoriale &amp; scripts créatifs</li>
+              <li>Tournages mensuels (studio &amp; extérieur)</li>
+              <li>Montage Reels, TikToks &amp; capsules</li>
+              <li>Gestion IG, TikTok, LinkedIn &amp; YouTube</li>
+              <li>Campagnes Meta Ads &amp; TikTok Ads</li>
+            </ul>
+            <a href="#contact" class="btn btn-outline btn-block" data-service-select="SMMA &amp; Publicité">
+              Demander un devis
+            </a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- -------------------------------------------------------------------
+         SECTION 5 : CONTACT & CONVERSION
+         ------------------------------------------------------------------- -->
+    <section class="section" id="contact">
+      <div class="container">
+        <div class="contact-layout">
+          <!-- Infos de contact -->
+          <div class="contact-info reveal">
+            <p class="eyebrow">05 / Contact</p>
+            <h2 class="section-title">Parlons de votre prochain projet</h2>
+            <p class="contact-lead">
+              Réservez le studio podcast, planifiez un tournage publicitaire ou confiez-nous vos réseaux sociaux. Nous intervenons sur tout l'axe <strong>Mohammedia – Casablanca – Rabat</strong>.
+            </p>
+
+            <div class="contact-details">
+              <div class="contact-item">
+                <div class="contact-icon" aria-hidden="true">
+                  <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"></path>
+                    <circle cx="12" cy="10" r="3"></circle>
+                  </svg>
+                </div>
+                <div>
+                  <span class="contact-item-label">Localisation</span>
+                  <p class="contact-item-value">Mohammedia, Maroc</p>
+                  <span class="contact-item-sub">Axe Mohammedia – Casablanca – Rabat</span>
+                </div>
+              </div>
+
+              <!-- EDIT: Remplacez le lien Instagram ci-dessous (et dans script.js -> SITE_CONFIG) -->
+              <a
+                href="https://instagram.com/lenshouseprod"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="contact-item contact-item-link"
+                data-instagram-link
+              >
+                <div class="contact-icon" aria-hidden="true">
+                  <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                    <rect width="20" height="20" x="2" y="2" rx="5" ry="5"></rect>
+                    <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path>
+                    <line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line>
+                  </svg>
+                </div>
+                <div>
+                  <span class="contact-item-label">Instagram</span>
+                  <p class="contact-item-value" data-instagram-handle>@lenshouseprod</p>
+                </div>
+                <span class="contact-arrow" aria-hidden="true">↗</span>
+              </a>
+
+              <!-- EDIT: Remplacez le numéro WhatsApp ci-dessous (et dans script.js -> SITE_CONFIG) -->
+              <a
+                href="https://wa.me/212600000000"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="contact-item contact-item-link"
+                data-whatsapp-link
+                data-whatsapp-message="Bonjour Lens House Prod, je souhaite discuter d'un projet."
+              >
+                <div class="contact-icon contact-icon-wa" aria-hidden="true">
+                  <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"></path>
+                  </svg>
+                </div>
+                <div>
+                  <span class="contact-item-label">WhatsApp Direct</span>
+                  <p class="contact-item-value" data-whatsapp-display>+212 6 00 00 00 00</p>
+                </div>
+                <span class="contact-arrow" aria-hidden="true">↗</span>
+              </a>
+            </div>
+          </div>
+
+          <!-- Formulaire de contact -->
+          <div class="contact-form-wrap reveal reveal-delay-1">
+            <!-- EDIT: Pour recevoir les messages par email, ajoutez l'attribut action="https://formspree.io/f/VOTRE_ID" method="POST" -->
+            <form class="contact-form" id="contact-form" novalidate>
+              <div class="form-group">
+                <label for="name">Nom complet</label>
+                <input
+                  type="text"
+                  id="name"
+                  name="name"
+                  placeholder="Ex. Youssef El Amrani"
+                  autocomplete="name"
+                  required
+                >
+                <span class="field-error" id="error-name" role="alert"></span>
+              </div>
+
+              <div class="form-group">
+                <label for="contact-field">Téléphone / Email</label>
+                <input
+                  type="text"
+                  id="contact-field"
+                  name="contact"
+                  placeholder="Ex. +212 6 XX XX XX XX ou email@exemple.com"
+                  autocomplete="email"
+                  required
+                >
+                <span class="field-error" id="error-contact" role="alert"></span>
+              </div>
+
+              <div class="form-group">
+                <label for="service">Service souhaité</label>
+                <div class="select-wrap">
+                  <select id="service" name="service" required>
+                    <option value="Studio Podcast (Location)">Studio Podcast (Location)</option>
+                    <option value="Pack Podcast Clé en Main">Pack Podcast Clé en Main</option>
+                    <option value="Filmmaking & Video Editing">Filmmaking &amp; Video Editing</option>
+                    <option value="SMMA & Publicité">SMMA &amp; Publicité</option>
+                    <option value="Autre projet">Autre projet</option>
+                  </select>
+                  <svg class="select-chevron" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <polyline points="6 9 12 15 18 9"></polyline>
+                  </svg>
+                </div>
+              </div>
+
+              <div class="form-group">
+                <label for="message">Message</label>
+                <textarea
+                  id="message"
+                  name="message"
+                  rows="4"
+                  placeholder="Décrivez brièvement votre besoin, la date souhaitée ou votre objectif..."
+                  required
+                ></textarea>
+                <span class="field-error" id="error-message" role="alert"></span>
+              </div>
+
+              <button type="submit" class="btn btn-primary btn-lg btn-block" id="submit-btn">
+                <span>Envoyer ma demande</span>
+                <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <line x1="22" y1="2" x2="11" y2="13"></line>
+                  <polygon points="22 2 15 22 11 13 2 9 22 2"></polygon>
+                </svg>
+              </button>
+
+              <!-- Message de confirmation après soumission -->
+              <div class="form-status" id="form-status" role="status" aria-live="polite" hidden></div>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- =====================================================================
+       FOOTER
+       ===================================================================== -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <a href="#accueil" class="brand">
+          <span class="brand-mark" aria-hidden="true"></span>
+          <span class="brand-text">LENS HOUSE <span class="brand-accent">PROD</span></span>
+        </a>
+        <p class="footer-tagline">
+          Production audiovisuelle, SMMA &amp; Studio Podcast — Mohammedia, Casablanca &amp; Rabat.
+        </p>
+      </div>
+
+      <nav class="footer-links" aria-label="Liens de pied de page">
+        <a href="#services">Services</a>
+        <a href="#studio">Le Studio</a>
+        <a href="#portfolio">Portfolio</a>
+        <a href="#packs">Packs</a>
+        <a href="#contact">Contact</a>
+      </nav>
+
+      <div class="footer-bottom">
+        <p>© <span id="current-year">2026</span> Lens House Prod. Tous droits réservés.</p>
+        <div class="footer-socials">
+          <a href="https://instagram.com/lenshouseprod" target="_blank" rel="noopener noreferrer" data-instagram-link aria-label="Instagram">Instagram</a>
+          <span aria-hidden="true">·</span>
+          <a href="https://wa.me/212600000000" target="_blank" rel="noopener noreferrer" data-whatsapp-link aria-label="WhatsApp">WhatsApp</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- =====================================================================
+       LIGHTBOX / MODALE PORTFOLIO
+       ===================================================================== -->
+  <div
+    class="modal"
+    id="portfolio-modal"
+    role="dialog"
+    aria-modal="true"
+    aria-labelledby="modal-title"
+    aria-hidden="true"
+    hidden
+  >
+    <div class="modal-backdrop" data-modal-close></div>
+    <div class="modal-dialog" role="document">
+      <button type="button" class="modal-close" id="modal-close" aria-label="Fermer l'aperçu">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <line x1="18" y1="6" x2="6" y2="18"></line>
+          <line x1="6" y1="6" x2="18" y2="18"></line>
+        </svg>
+      </button>
+
+      <!-- Conteneur média : photo, vidéo MP4 ou iframe YouTube/Vimeo -->
+      <div class="modal-media" id="modal-media"></div>
+
+      <div class="modal-body">
+        <div class="modal-meta-top">
+          <span class="modal-category" id="modal-category"></span>
+          <span class="modal-year" id="modal-year"></span>
+        </div>
+        <h3 class="modal-title" id="modal-title"></h3>
+        <p class="modal-desc" id="modal-desc"></p>
+        <div class="modal-tags" id="modal-tags"></div>
+
+        <div class="modal-footer">
+          <div class="modal-nav">
+            <button type="button" class="modal-nav-btn" id="modal-prev" aria-label="Projet précédent">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <polyline points="15 18 9 12 15 6"></polyline>
+              </svg>
+            </button>
+            <button type="button" class="modal-nav-btn" id="modal-next" aria-label="Projet suivant">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <polyline points="9 18 15 12 9 6"></polyline>
+              </svg>
+            </button>
+          </div>
+          <a href="#contact" class="btn btn-primary btn-sm" id="modal-cta">
+            Un projet similaire ?
+          </a>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- =====================================================================
+       BOUTON WHATSAPP FLOTTANT
+       EDIT: Remplacez 212600000000 ici ET dans script.js (SITE_CONFIG.whatsappNumber)
+       ===================================================================== -->
+  <a
+    href="https://wa.me/212600000000?text=Bonjour%20Lens%20House%20Prod%2C%20je%20souhaite%20un%20renseignement."
+    target="_blank"
+    rel="noopener noreferrer"
+    class="whatsapp-float"
+    aria-label="Contacter Lens House Prod sur WhatsApp"
+    data-whatsapp-link
+    data-whatsapp-message="Bonjour Lens House Prod, je souhaite un renseignement."
+  >
+    <svg width="26" height="26" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+      <path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 0 1-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 0 1-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 0 1 2.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0 0 12.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 0 0 5.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 0 0-3.48-8.413Z"/>
+    </svg>
+    <span class="whatsapp-label">WhatsApp</span>
+  </a>
+
+  <script src="script.js" defer></script>
+</body>
+</html>
