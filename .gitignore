@@ -1,0 +1,12 @@
+.vercel
+.env*
+
+*.mp4
+*.MP4
+*.mov
+*.MOV
+
+*.mp4
+*.MP4
+*.mov
+*.MOV

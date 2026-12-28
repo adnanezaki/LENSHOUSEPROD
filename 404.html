@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="robots" content="noindex, follow">
+  <meta name="theme-color" content="#0A0A0A">
+  <title>Page introuvable — LENSHOUSEPROD</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;600;700&family=Syne:wght@700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/styles.css">
+  <style>
+    .error-page {
+      min-height: 100svh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+      padding: 40px 20px;
+    }
+    .error-card {
+      max-width: 580px;
+      padding: 48px 32px;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-lg);
+      box-shadow: var(--shadow-lg);
+    }
+    .error-code {
+      font-family: var(--font-display);
+      font-size: clamp(3.5rem, 12vw, 6rem);
+      font-weight: 800;
+      line-height: 1;
+      color: var(--accent);
+      margin-bottom: 12px;
+    }
+    .error-title {
+      font-family: var(--font-display);
+      font-size: clamp(1.4rem, 4vw, 2rem);
+      margin-bottom: 12px;
+    }
+    .error-text {
+      color: var(--text-muted);
+      margin-bottom: 28px;
+    }
+    .error-actions {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 12px;
+      margin-bottom: 24px;
+    }
+    .error-contact {
+      font-family: var(--font-mono);
+      font-size: 0.84rem;
+      color: var(--text-subtle);
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 12px;
+    }
+    .error-contact a {
+      color: var(--accent);
+    }
+  </style>
+</head>
+<body>
+  <main class="error-page">
+    <div class="error-card">
+      <p class="eyebrow">LENSHOUSEPROD</p>
+      <div class="error-code">404</div>
+      <h1 class="error-title">Cette page n'existe pas ou a été déplacée</h1>
+      <p class="error-text">
+        Retrouvez nos réalisations photo &amp; vidéo, notre studio podcast ou demandez un devis personnalisé directement.
+      </p>
+      <div class="error-actions">
+        <a href="/" class="btn btn-primary">Retour à l'accueil</a>
+        <a href="/#portfolio" class="btn btn-outline">Voir le portfolio</a>
+        <a href="/#contact" class="btn btn-outline">Demander un devis</a>
+      </div>
+      <div class="error-contact">
+        <a href="tel:+212663311208">+212663311208</a>
+        <span aria-hidden="true">·</span>
+        <a href="mailto:lenshouseprod@gmail.com">lenshouseprod@gmail.com</a>
+      </div>
+    </div>
+  </main>
+</body>
+</html>
