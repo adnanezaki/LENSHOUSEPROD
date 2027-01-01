@@ -5,117 +5,265 @@
   xmlns:video="http://www.google.com/schemas/sitemap-video/1.1"
 >
   <url>
-    <loc>https://lenshouseprod.vercel.app/</loc>
-    <lastmod>2026-12-28</lastmod>
+    <loc>https://lenshouseprod.com/</loc>
+    <lastmod>2027-01-01</lastmod>
     <changefreq>weekly</changefreq>
     <priority>1.0</priority>
     <image:image>
-      <image:loc>https://lenshouseprod.vercel.app/assets/hero-studio.jpg</image:loc>
-      <image:title>LENSHOUSEPROD — Studio de production audiovisuelle</image:title>
-      <image:caption>Caméra cinéma en studio sombre à Mohammedia, Maroc.</image:caption>
+      <image:loc>https://lenshouseprod.com/assets/hero-studio.jpg</image:loc>
+      <image:title>Lens House Prod — Studio de production audiovisuelle</image:title>
     </image:image>
+  </url>
+  <url>
+    <loc>https://lenshouseprod.com/services</loc>
+    <lastmod>2027-01-01</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://lenshouseprod.com/services/studio-podcast</loc>
+    <lastmod>2027-01-01</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
     <image:image>
-      <image:loc>https://lenshouseprod.vercel.app/assets/studio-podcast.jpg</image:loc>
-      <image:title>Studio Podcast LENSHOUSEPROD à Mohammedia</image:title>
-      <image:caption>Plateau podcast insonorisé avec micros broadcast et éclairage cinéma.</image:caption>
+      <image:loc>https://lenshouseprod.com/assets/studio-podcast.jpg</image:loc>
+      <image:title>Studio Podcast Lens House Prod à Mohammedia</image:title>
     </image:image>
+  </url>
+  <url>
+    <loc>https://lenshouseprod.com/services/production-audiovisuelle</loc>
+    <lastmod>2027-01-01</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
     <image:image>
-      <image:loc>https://lenshouseprod.vercel.app/assets/portfolio-podcast-1.jpg</image:loc>
-      <image:title>Podcast Visionnaires — Épisode #12</image:title>
-      <image:caption>Captation multi-caméras 4K d’une interview fondateur dans notre studio acoustique à Mohammedia.</image:caption>
+      <image:loc>https://lenshouseprod.com/assets/portfolio-film-1.jpg</image:loc>
+      <image:title>Production audiovisuelle &amp; films publicitaires</image:title>
     </image:image>
+  </url>
+  <url>
+    <loc>https://lenshouseprod.com/services/photographie</loc>
+    <lastmod>2027-01-01</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://lenshouseprod.com/services/smma-publicite</loc>
+    <lastmod>2027-01-01</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
     <image:image>
-      <image:loc>https://lenshouseprod.vercel.app/assets/portfolio-film-1.jpg</image:loc>
-      <image:title>Campagne Fragrance Nocturne</image:title>
-      <image:caption>Film publicitaire 30 secondes tourné sur slider motorisé avec éclairage ambre et sound design immersif.</image:caption>
+      <image:loc>https://lenshouseprod.com/assets/portfolio-reels-1.jpg</image:loc>
+      <image:title>SMMA &amp; Publicité digitale</image:title>
     </image:image>
+  </url>
+  <url>
+    <loc>https://lenshouseprod.com/portfolio</loc>
+    <lastmod>2027-01-01</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://lenshouseprod.com/a-propos</loc>
+    <lastmod>2027-01-01</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://lenshouseprod.com/production-audiovisuelle-casablanca</loc>
+    <lastmod>2027-01-01</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://lenshouseprod.com/production-audiovisuelle-rabat</loc>
+    <lastmod>2027-01-01</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://lenshouseprod.com/contact</loc>
+    <lastmod>2027-01-01</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://lenshouseprod.com/portfolio/festival-des-plages-aftermovie</loc>
+    <lastmod>2027-01-01</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
     <image:image>
-      <image:loc>https://lenshouseprod.vercel.app/assets/portfolio-reels-1.jpg</image:loc>
-      <image:title>Série Reels &amp; Growth — Lifestyle</image:title>
-      <image:caption>Production mensuelle de Reels rythmés sur gimbal vertical et gestion de campagnes Meta Ads.</image:caption>
-    </image:image>
-    <image:image>
-      <image:loc>https://lenshouseprod.vercel.app/assets/portfolio-podcast-2.jpg</image:loc>
-      <image:title>Talk-Show Entrepreneurs — Régie Live</image:title>
-      <image:caption>Captation en direct avec monitoring 4 écrans, commutation live multi-angles et audio multipiste.</image:caption>
-    </image:image>
-    <image:image>
-      <image:loc>https://drive.google.com/thumbnail?id=1NJSMHVU_7M85-gl5QVIaySepw4mPGyA5&amp;sz=w1600</image:loc>
-      <image:title>Aïn Atlas — Surf &amp; Esprit Côtier</image:title>
-      <image:caption>Reportage photographique immersif de 93 clichés uniques mêlant action surf en mer et lifestyle côtier.</image:caption>
-    </image:image>
-    <image:image>
-      <image:loc>https://drive.google.com/thumbnail?id=1IANPI-y2lwVFb_n6eDbOwod2sXZKOWzF&amp;sz=w1600</image:loc>
-      <image:title>Hôtel Ibis — Architecture &amp; Art de Recevoir</image:title>
-      <image:caption>Série de 63 photographies d’architecture et d’intérieur mettant en valeur les espaces hôteliers.</image:caption>
-    </image:image>
-    <image:image>
-      <image:loc>https://drive.google.com/thumbnail?id=1iR9ShnGG0wSHuIcqu-U0JIEmgS1de1KG&amp;sz=w1600</image:loc>
-      <image:title>Table d’Exception — Savoir-Faire Culinaire</image:title>
-      <image:caption>Reportage culinaire de 75 photos capturant les gestes des chefs et l’art de la table.</image:caption>
-    </image:image>
-    <image:image>
-      <image:loc>https://drive.google.com/thumbnail?id=13BlXZM-So3mHMN50OQM-2z_T5cuOW59K&amp;sz=w1600</image:loc>
-      <image:title>Festival des Plages — Scène &amp; Public Live</image:title>
-      <image:caption>Portraits scéniques saisis sous les projecteurs lors du Festival des Plages Maroc Telecom.</image:caption>
-    </image:image>
-    <image:image>
-      <image:loc>https://drive.google.com/thumbnail?id=1Bi2qXejFW9W4_BSkHioSIRcwIRVWAeBW&amp;sz=w1600</image:loc>
-      <image:title>Zenata Open Air — Marché &amp; Rencontres</image:title>
-      <image:caption>Couverture événementielle de 37 clichés lumineux dédiés aux artisans locaux et familles.</image:caption>
-    </image:image>
-    <image:image>
-      <image:loc>https://drive.google.com/thumbnail?id=1NynjNQk2PxUvLSwA4Cx-d9k7OoQAZah0&amp;sz=w1600</image:loc>
-      <image:title>Moro — Teaser Clip Officiel</image:title>
-      <image:caption>Planche teaser cinématographique annonçant la sortie du clip musical Moro.</image:caption>
+      <image:loc>https://drive.google.com/thumbnail?id=1VDV46xlnCP38bbdzw40WOk9evsit-Fle&amp;sz=w1600</image:loc>
+      <image:title>Festival des Plages — Aftermovie Live</image:title>
+      <image:caption>Aftermovie nerveux captant l’énergie de la scène principale, la ferveur du public et les temps forts du concert live au Festival des Plages 2025.</image:caption>
     </image:image>
     <video:video>
       <video:thumbnail_loc>https://drive.google.com/thumbnail?id=1VDV46xlnCP38bbdzw40WOk9evsit-Fle&amp;sz=w1200</video:thumbnail_loc>
       <video:title>Festival des Plages — Aftermovie Live</video:title>
-      <video:description>Aftermovie nerveux captant l’énergie de la scène principale et du public au Festival des Plages 2025.</video:description>
+      <video:description>Aftermovie nerveux captant l’énergie de la scène principale, la ferveur du public et les temps forts du concert live au Festival des Plages 2025.</video:description>
       <video:player_loc>https://drive.google.com/file/d/1iEKUKjNF-73FWzT3TLGAi83I7Lupg-Ru/preview</video:player_loc>
       <video:publication_date>2025-08-15T12:00:00+01:00</video:publication_date>
       <video:family_friendly>yes</video:family_friendly>
     </video:video>
-    <video:video>
-      <video:thumbnail_loc>https://drive.google.com/thumbnail?id=1RqvCS8d6HcYqvPdozb9eArJUaLOPs45j&amp;sz=w1200</video:thumbnail_loc>
-      <video:title>Aïn Atlas — Capsule Océan &amp; Mouvement</video:title>
-      <video:description>Capsule vidéo dynamique dédiée à l’univers du surf et de la glisse sur la côte atlantique.</video:description>
-      <video:player_loc>https://drive.google.com/file/d/112xSM0bZLUI2Ah8gk7S_11py1_Pa32h8/preview</video:player_loc>
-      <video:publication_date>2025-09-01T12:00:00+01:00</video:publication_date>
-      <video:family_friendly>yes</video:family_friendly>
-    </video:video>
+  </url>
+  <url>
+    <loc>https://lenshouseprod.com/portfolio/ain-atlas-surf</loc>
+    <lastmod>2027-01-01</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <image:image>
+      <image:loc>https://drive.google.com/thumbnail?id=1NJSMHVU_7M85-gl5QVIaySepw4mPGyA5&amp;sz=w1600</image:loc>
+      <image:title>Aïn Atlas — Surf &amp; Esprit Côtier</image:title>
+      <image:caption>Reportage photographique immersif de 93 clichés uniques mêlant action surf en mer, préparation côtière et instants lifestyle baignés de lumière atlantique.</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://lenshouseprod.com/portfolio/hotel-ibis-france</loc>
+    <lastmod>2027-01-01</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <image:image>
+      <image:loc>https://drive.google.com/thumbnail?id=1IANPI-y2lwVFb_n6eDbOwod2sXZKOWzF&amp;sz=w1600</image:loc>
+      <image:title>Hôtel Ibis — Architecture &amp; Art de Recevoir</image:title>
+      <image:caption>Série complète de 63 photographies d’architecture et d’intérieur mettant en valeur la véranda végétalisée, les volumes et l’atmosphère chaleureuse de l’établissement.</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://lenshouseprod.com/portfolio/table-dexception-culinaire</loc>
+    <lastmod>2027-01-01</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <image:image>
+      <image:loc>https://drive.google.com/thumbnail?id=1iR9ShnGG0wSHuIcqu-U0JIEmgS1de1KG&amp;sz=w1600</image:loc>
+      <image:title>Table d’Exception — Savoir-Faire Culinaire</image:title>
+      <image:caption>Reportage culinaire de 75 clichés capturant les gestes des chefs, les textures d’ingrédients et l’élégance du service lors d’une réception privée.</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://lenshouseprod.com/portfolio/umbra-fest-aftermovie</loc>
+    <lastmod>2027-01-01</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <image:image>
+      <image:loc>https://drive.google.com/thumbnail?id=1_KO17eqolvYTOMkbgzDMTLAiCuIXUVx_&amp;sz=w1600</image:loc>
+      <image:title>Umbra Fest — Aftermovie Officiel</image:title>
+      <image:caption>Récapitulatif vidéo officiel du festival : transitions rythmées, sound design percutant et montage pensé pour la diffusion sociale.</image:caption>
+    </image:image>
     <video:video>
       <video:thumbnail_loc>https://drive.google.com/thumbnail?id=1_KO17eqolvYTOMkbgzDMTLAiCuIXUVx_&amp;sz=w1200</video:thumbnail_loc>
       <video:title>Umbra Fest — Aftermovie Officiel</video:title>
-      <video:description>Récapitulatif vidéo officiel du festival : transitions rythmées et sound design percutant.</video:description>
+      <video:description>Récapitulatif vidéo officiel du festival : transitions rythmées, sound design percutant et montage pensé pour la diffusion sociale.</video:description>
       <video:player_loc>https://drive.google.com/file/d/1_KO17eqolvYTOMkbgzDMTLAiCuIXUVx_/preview</video:player_loc>
       <video:publication_date>2025-10-10T12:00:00+01:00</video:publication_date>
       <video:family_friendly>yes</video:family_friendly>
     </video:video>
+  </url>
+  <url>
+    <loc>https://lenshouseprod.com/portfolio/ain-atlas-capsule-ocean</loc>
+    <lastmod>2027-01-01</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <image:image>
+      <image:loc>https://drive.google.com/thumbnail?id=1RqvCS8d6HcYqvPdozb9eArJUaLOPs45j&amp;sz=w1600</image:loc>
+      <image:title>Aïn Atlas — Capsule Océan &amp; Mouvement</image:title>
+      <image:caption>Capsule vidéo dynamique dédiée à l’univers du surf et de la glisse sur la côte atlantique : cadence fluide, plans d’action serrés et étalonnage lumineux.</image:caption>
+    </image:image>
+    <video:video>
+      <video:thumbnail_loc>https://drive.google.com/thumbnail?id=1RqvCS8d6HcYqvPdozb9eArJUaLOPs45j&amp;sz=w1200</video:thumbnail_loc>
+      <video:title>Aïn Atlas — Capsule Océan &amp; Mouvement</video:title>
+      <video:description>Capsule vidéo dynamique dédiée à l’univers du surf et de la glisse sur la côte atlantique : cadence fluide, plans d’action serrés et étalonnage lumineux.</video:description>
+      <video:player_loc>https://drive.google.com/file/d/112xSM0bZLUI2Ah8gk7S_11py1_Pa32h8/preview</video:player_loc>
+      <video:publication_date>2025-09-01T12:00:00+01:00</video:publication_date>
+      <video:family_friendly>yes</video:family_friendly>
+    </video:video>
+  </url>
+  <url>
+    <loc>https://lenshouseprod.com/portfolio/festival-des-plages-scene-live</loc>
+    <lastmod>2027-01-01</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <image:image>
+      <image:loc>https://drive.google.com/thumbnail?id=13BlXZM-So3mHMN50OQM-2z_T5cuOW59K&amp;sz=w1600</image:loc>
+      <image:title>Festival des Plages — Scène &amp; Public Live</image:title>
+      <image:caption>Série concert de 4 portraits scéniques saisis sous les projecteurs : émotion live, présence artistique et complicité avec le public.</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://lenshouseprod.com/portfolio/zenata-open-air</loc>
+    <lastmod>2027-01-01</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <image:image>
+      <image:loc>https://drive.google.com/thumbnail?id=1Bi2qXejFW9W4_BSkHioSIRcwIRVWAeBW&amp;sz=w1600</image:loc>
+      <image:title>Zenata Open Air — Marché &amp; Rencontres</image:title>
+      <image:caption>Couverture photographique de 37 clichés lumineux dédiés aux artisans locaux, aux échanges conviviaux et aux temps forts en plein air.</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://lenshouseprod.com/portfolio/kbs-capsule-brandee</loc>
+    <lastmod>2027-01-01</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <image:image>
+      <image:loc>https://drive.google.com/thumbnail?id=1irhDQF6nbrjv1pa1XABUvnZWBUCkyzZq&amp;sz=w1600</image:loc>
+      <image:title>KBS — Capsule Brandée &amp; Impact Social</image:title>
+      <image:caption>Montage vertical rythmé conçu pour les réseaux sociaux : accroche visuelle immédiate, coupe dynamique et finition contrastée prête pour les campagnes Ads.</image:caption>
+    </image:image>
     <video:video>
       <video:thumbnail_loc>https://drive.google.com/thumbnail?id=1irhDQF6nbrjv1pa1XABUvnZWBUCkyzZq&amp;sz=w1200</video:thumbnail_loc>
       <video:title>KBS — Capsule Brandée &amp; Impact Social</video:title>
-      <video:description>Montage vertical rythmé conçu pour les réseaux sociaux et campagnes publicitaires.</video:description>
+      <video:description>Montage vertical rythmé conçu pour les réseaux sociaux : accroche visuelle immédiate, coupe dynamique et finition contrastée prête pour les campagnes Ads.</video:description>
       <video:player_loc>https://drive.google.com/file/d/1irhDQF6nbrjv1pa1XABUvnZWBUCkyzZq/preview</video:player_loc>
       <video:publication_date>2025-10-20T12:00:00+01:00</video:publication_date>
       <video:family_friendly>yes</video:family_friendly>
     </video:video>
+  </url>
+  <url>
+    <loc>https://lenshouseprod.com/portfolio/trio-sequence-live-01</loc>
+    <lastmod>2027-01-01</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <image:image>
+      <image:loc>https://drive.google.com/thumbnail?id=1m7ot8_Ybqd9nHqFhOE9Kst0POWnpRbW_&amp;sz=w1600</image:loc>
+      <image:title>Trio — Séquence Live 01</image:title>
+      <image:caption>Première déclinaison visuelle du projet Trio : montage nerveux, cadence maîtrisée et mise en valeur fluide de la performance filmée.</image:caption>
+    </image:image>
     <video:video>
       <video:thumbnail_loc>https://drive.google.com/thumbnail?id=1m7ot8_Ybqd9nHqFhOE9Kst0POWnpRbW_&amp;sz=w1200</video:thumbnail_loc>
       <video:title>Trio — Séquence Live 01</video:title>
-      <video:description>Première déclinaison visuelle du projet Trio : capture dynamique et rythme maîtrisé.</video:description>
+      <video:description>Première déclinaison visuelle du projet Trio : montage nerveux, cadence maîtrisée et mise en valeur fluide de la performance filmée.</video:description>
       <video:player_loc>https://drive.google.com/file/d/1m7ot8_Ybqd9nHqFhOE9Kst0POWnpRbW_/preview</video:player_loc>
       <video:publication_date>2025-06-24T12:00:00+01:00</video:publication_date>
       <video:family_friendly>yes</video:family_friendly>
     </video:video>
+  </url>
+  <url>
+    <loc>https://lenshouseprod.com/portfolio/trio-cut-etendu-02</loc>
+    <lastmod>2027-01-01</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <image:image>
+      <image:loc>https://drive.google.com/thumbnail?id=18p7PaMIQPPM_SXLG2B7kw6MPkTDhG2in&amp;sz=w1600</image:loc>
+      <image:title>Trio — Cut Étendu 02</image:title>
+      <image:caption>Seconde version longue offrant une immersion prolongée dans l’univers visuel du projet Trio, pensée pour la diffusion YouTube et grand écran.</image:caption>
+    </image:image>
     <video:video>
       <video:thumbnail_loc>https://drive.google.com/thumbnail?id=18p7PaMIQPPM_SXLG2B7kw6MPkTDhG2in&amp;sz=w1200</video:thumbnail_loc>
       <video:title>Trio — Cut Étendu 02</video:title>
-      <video:description>Version longue immersive du projet Trio pensée pour la diffusion YouTube et grand écran.</video:description>
+      <video:description>Seconde version longue offrant une immersion prolongée dans l’univers visuel du projet Trio, pensée pour la diffusion YouTube et grand écran.</video:description>
       <video:player_loc>https://drive.google.com/file/d/18p7PaMIQPPM_SXLG2B7kw6MPkTDhG2in/preview</video:player_loc>
       <video:publication_date>2025-06-24T15:00:00+01:00</video:publication_date>
       <video:family_friendly>yes</video:family_friendly>
     </video:video>
+  </url>
+  <url>
+    <loc>https://lenshouseprod.com/portfolio/moro-teaser-clip</loc>
+    <lastmod>2027-01-01</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <image:image>
+      <image:loc>https://drive.google.com/thumbnail?id=1NynjNQk2PxUvLSwA4Cx-d9k7OoQAZah0&amp;sz=w1600</image:loc>
+      <image:title>Moro — Teaser Clip Officiel</image:title>
+      <image:caption>Planche teaser cinématographique annonçant la sortie du clip musical Moro : contraste intense, lueurs chaudes et direction artistique urbaine.</image:caption>
+    </image:image>
   </url>
 </urlset>

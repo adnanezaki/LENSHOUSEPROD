@@ -1,0 +1,18 @@
+{
+  "name": "Lens House Prod",
+  "short_name": "Lens House",
+  "description": "Studio de production audiovisuelle, photographie éditoriale, SMMA et studio podcast basé à Mohammedia (axe Casablanca – Rabat, Maroc).",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#080807",
+  "theme_color": "#080807",
+  "lang": "fr-MA",
+  "icons": [
+    {
+      "src": "/favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
