@@ -48,8 +48,8 @@ function encodeMediaPath(rawPath) {
 
 /* --------------------------------------------------------------------------
    PORTFOLIO / RÉALISATIONS
-   Fusion des 4 créations studio existantes + tous les médias découverts dans
-   assets/Portfolio/ (via assets/portfolio-manifest.js).
+   Fusion des 4 créations studio locales + tous les médias liés depuis
+   Google Drive (via assets/portfolio-manifest.js).
    Les titres, catégories et accroches sont éditorialisés — aucun nom de
    dossier technique brut n'est affiché côté visiteur.
    -------------------------------------------------------------------------- */
@@ -61,6 +61,10 @@ function getFolderImages(folderKey) {
 
 function getFolderVideo(folderKey, index = 0) {
   return PORTFOLIO_MANIFEST[folderKey]?.videos?.[index]?.src || '';
+}
+
+function getFolderVideoThumbnail(folderKey, index = 0) {
+  return PORTFOLIO_MANIFEST[folderKey]?.videos?.[index]?.thumbnail || '';
 }
 
 const PROJECTS = [
@@ -130,7 +134,7 @@ const PROJECTS = [
     serviceMatch: 'Studio Podcast (Location)',
   },
 
-  /* --- 2. Nouveaux projets éditorialisés (assets/Portfolio/) --- */
+  /* --- 2. Projets éditorialisés (hébergés sur Google Drive) --- */
   {
     id: 'chaba-marya-live-video',
     title: 'Festival des Plages — Aftermovie Live',
@@ -138,10 +142,10 @@ const PROJECTS = [
     categoryLabel: 'Événementiel',
     client: 'Scène Maroc Telecom · 2025',
     year: '2025',
-    mediaType: 'video',
+    mediaType: 'iframe',
     mediaSrc: getFolderVideo('chaba marya festival maroc telecom', 0),
-    poster: 'assets/Portfolio/chaba marya festival maroc telecom/AIN ATlas-394.jpg',
-    thumbnail: 'assets/Portfolio/chaba marya festival maroc telecom/AIN ATlas-394.jpg',
+    poster: 'https://drive.google.com/thumbnail?id=1VDV46xlnCP38bbdzw40WOk9evsit-Fle&sz=w1600',
+    thumbnail: 'https://drive.google.com/thumbnail?id=1VDV46xlnCP38bbdzw40WOk9evsit-Fle&sz=w1200',
     alt: 'Chanteuse sur scène sous les projecteurs lors du Festival des Plages Maroc Telecom',
     description:
       'Aftermovie nerveux captant l’énergie de la scène principale, l’ambiance du public et les temps forts du concert live au Festival des Plages 2025.',
@@ -156,8 +160,8 @@ const PROJECTS = [
     client: 'Série Sport & Océan · Maroc',
     year: '2025',
     mediaType: 'image',
-    thumbnail: 'assets/Portfolio/ain atlas/AIN ATlas-1.jpg',
-    mediaSrc: 'assets/Portfolio/ain atlas/AIN ATlas-1.jpg',
+    thumbnail: 'https://drive.google.com/thumbnail?id=1NJSMHVU_7M85-gl5QVIaySepw4mPGyA5&sz=w1200',
+    mediaSrc: 'https://drive.google.com/thumbnail?id=1NJSMHVU_7M85-gl5QVIaySepw4mPGyA5&sz=w1600',
     gallery: getFolderImages('ain atlas'),
     alt: 'Surfeur glissant sur une vague lumineuse de l’Atlantique lors du reportage photo Aïn Atlas',
     description:
@@ -172,10 +176,10 @@ const PROJECTS = [
     categoryLabel: 'Film & Pub',
     client: 'Série Sport & Lifestyle · Maroc',
     year: '2025',
-    mediaType: 'video',
+    mediaType: 'iframe',
     mediaSrc: getFolderVideo('ain atlas', 0),
-    poster: 'assets/Portfolio/ain atlas/AIN ATlas-2.jpg',
-    thumbnail: 'assets/Portfolio/ain atlas/AIN ATlas-2.jpg',
+    poster: 'https://drive.google.com/thumbnail?id=1RqvCS8d6HcYqvPdozb9eArJUaLOPs45j&sz=w1600',
+    thumbnail: 'https://drive.google.com/thumbnail?id=1RqvCS8d6HcYqvPdozb9eArJUaLOPs45j&sz=w1200',
     alt: 'Surfeur sur une vague turquoise capturé pour la capsule vidéo Aïn Atlas',
     description:
       'Capsule vidéo dynamique dédiée à l’univers du surf et de la glisse sur la côte atlantique : cadence fluide, plans d’action serrés et étalonnage lumineux.',
@@ -190,8 +194,8 @@ const PROJECTS = [
     client: 'Hôtellerie · France',
     year: '2025',
     mediaType: 'image',
-    thumbnail: 'assets/Portfolio/Hotel ibis france/DSC00008.jpg',
-    mediaSrc: 'assets/Portfolio/Hotel ibis france/DSC00008.jpg',
+    thumbnail: 'https://drive.google.com/thumbnail?id=1IANPI-y2lwVFb_n6eDbOwod2sXZKOWzF&sz=w1200',
+    mediaSrc: 'https://drive.google.com/thumbnail?id=1IANPI-y2lwVFb_n6eDbOwod2sXZKOWzF&sz=w1600',
     gallery: getFolderImages('Hotel ibis france'),
     alt: 'Véranda lumineuse et espace restauration végétalisé de l’Hôtel Ibis capturés en lumière naturelle',
     description:
@@ -207,8 +211,8 @@ const PROJECTS = [
     client: 'Traiteur & Gastronomie · Maroc',
     year: '2025',
     mediaType: 'image',
-    thumbnail: 'assets/Portfolio/payla/AIN ATlas-230.jpg',
-    mediaSrc: 'assets/Portfolio/payla/AIN ATlas-230.jpg',
+    thumbnail: 'https://drive.google.com/thumbnail?id=1iR9ShnGG0wSHuIcqu-U0JIEmgS1de1KG&sz=w1200',
+    mediaSrc: 'https://drive.google.com/thumbnail?id=1iR9ShnGG0wSHuIcqu-U0JIEmgS1de1KG&sz=w1600',
     gallery: getFolderImages('payla'),
     alt: 'Dégustation d’huîtres fraîches et service traiteur soigné lors d’une réception gastronomique',
     description:
@@ -224,8 +228,8 @@ const PROJECTS = [
     client: 'Scène Maroc Telecom · 2025',
     year: '2025',
     mediaType: 'image',
-    thumbnail: 'assets/Portfolio/chaba marya festival maroc telecom/AIN ATlas-393.jpg',
-    mediaSrc: 'assets/Portfolio/chaba marya festival maroc telecom/AIN ATlas-393.jpg',
+    thumbnail: 'https://drive.google.com/thumbnail?id=13BlXZM-So3mHMN50OQM-2z_T5cuOW59K&sz=w1200',
+    mediaSrc: 'https://drive.google.com/thumbnail?id=13BlXZM-So3mHMN50OQM-2z_T5cuOW59K&sz=w1600',
     gallery: getFolderImages('chaba marya festival maroc telecom'),
     alt: 'Artiste au micro souriant sur la scène du Festival des Plages Maroc Telecom devant le batteur',
     description:
@@ -241,8 +245,8 @@ const PROJECTS = [
     client: 'Événement Communautaire · Zenata',
     year: '2025',
     mediaType: 'image',
-    thumbnail: 'assets/Portfolio/znata_/DSC01016.JPG',
-    mediaSrc: 'assets/Portfolio/znata_/DSC01016.JPG',
+    thumbnail: 'https://drive.google.com/thumbnail?id=1Bi2qXejFW9W4_BSkHioSIRcwIRVWAeBW&sz=w1200',
+    mediaSrc: 'https://drive.google.com/thumbnail?id=1Bi2qXejFW9W4_BSkHioSIRcwIRVWAeBW&sz=w1600',
     gallery: getFolderImages('znata_'),
     alt: 'Visiteurs et créatrices échangeant autour de stands artisanaux lors d’un événement en plein air à Zenata',
     description:
@@ -257,10 +261,10 @@ const PROJECTS = [
     categoryLabel: 'Événementiel',
     client: 'Umbra Fest · Édition Spéciale',
     year: '2025',
-    mediaType: 'video',
+    mediaType: 'iframe',
     mediaSrc: getFolderVideo('UMBRA FEST', 0),
-    poster: '',
-    thumbnail: '',
+    poster: getFolderVideoThumbnail('UMBRA FEST', 0),
+    thumbnail: getFolderVideoThumbnail('UMBRA FEST', 0),
     alt: 'Aftermovie officiel du festival Umbra Fest monté au format social media',
     description:
       'Récapitulatif vidéo officiel du festival : transitions rythmées, sound design percutant et format pensé pour maximiser l’engagement Instagram.',
@@ -274,10 +278,10 @@ const PROJECTS = [
     categoryLabel: 'Reels & SMMA',
     client: 'KBS · Branded Content',
     year: '2025',
-    mediaType: 'video',
+    mediaType: 'iframe',
     mediaSrc: getFolderVideo('KBS', 0),
-    poster: '',
-    thumbnail: '',
+    poster: getFolderVideoThumbnail('KBS', 0),
+    thumbnail: getFolderVideoThumbnail('KBS', 0),
     alt: 'Capsule vidéo verticale brandée produite pour KBS par Lens House Prod',
     description:
       'Montage vertical rythmé conçu pour les réseaux sociaux : accroche immédiate, coupe dynamique et finition contrastée adaptée aux campagnes Ads.',
@@ -291,10 +295,10 @@ const PROJECTS = [
     categoryLabel: 'Film & Pub',
     client: 'Production Collective · Maroc',
     year: '2025',
-    mediaType: 'video',
+    mediaType: 'iframe',
     mediaSrc: getFolderVideo('trio_', 0),
-    poster: '',
-    thumbnail: '',
+    poster: getFolderVideoThumbnail('trio_', 0),
+    thumbnail: getFolderVideoThumbnail('trio_', 0),
     alt: 'Séquence filmée Trio 01 — capture dynamique et montage rythmé',
     description:
       'Première déclinaison visuelle du projet Trio : montage dynamique, rythme maîtrisé et mise en valeur fluide de la performance filmée.',
@@ -308,10 +312,10 @@ const PROJECTS = [
     categoryLabel: 'Film & Pub',
     client: 'Production Collective · Maroc',
     year: '2025',
-    mediaType: 'video',
+    mediaType: 'iframe',
     mediaSrc: getFolderVideo('trio_', 1),
-    poster: '',
-    thumbnail: '',
+    poster: getFolderVideoThumbnail('trio_', 1),
+    thumbnail: getFolderVideoThumbnail('trio_', 1),
     alt: 'Version longue Trio 02 — cut étendu réalisé par Lens House Prod',
     description:
       'Seconde version longue offrant une immersion prolongée dans l’univers visuel du projet Trio, pensée pour la diffusion YouTube et grand écran.',
@@ -326,8 +330,8 @@ const PROJECTS = [
     client: 'Production Musicale · Maroc',
     year: '2025',
     mediaType: 'image',
-    thumbnail: 'assets/Portfolio/clip moro/Coming soon .jpg',
-    mediaSrc: 'assets/Portfolio/clip moro/Coming soon .jpg',
+    thumbnail: 'https://drive.google.com/thumbnail?id=1NynjNQk2PxUvLSwA4Cx-d9k7OoQAZah0&sz=w1200',
+    mediaSrc: 'https://drive.google.com/thumbnail?id=1NynjNQk2PxUvLSwA4Cx-d9k7OoQAZah0&sz=w1600',
     alt: 'Visuel teaser en quatre plans du clip musical Moro avec flammes, silhouettes urbaines et éclairage néon',
     description:
       'Planche teaser cinématographique annonçant la sortie du clip musical Moro : contraste intense, lueur ambre et direction artistique urbaine.',
@@ -622,6 +626,7 @@ function initPortfolio() {
              alt="${escapeHtml(altText)}"
              loading="lazy"
              decoding="async"
+             referrerpolicy="no-referrer"
            >`;
 
       const galleryCount = Array.isArray(project.gallery) ? project.gallery.length : 0;
@@ -693,6 +698,7 @@ function initPortfolio() {
     img.alt = `${project.title} — photo ${currentGalleryIndex + 1} sur ${currentGallery.length}`;
     img.loading = 'eager';
     img.decoding = 'async';
+    img.referrerPolicy = 'no-referrer';
     modalMedia.appendChild(img);
     updateGalleryUI();
   };
@@ -746,6 +752,7 @@ function initPortfolio() {
       img.alt = altText;
       img.loading = 'eager';
       img.decoding = 'async';
+      img.referrerPolicy = 'no-referrer';
       modalMedia.appendChild(img);
       updateGalleryUI();
     }
